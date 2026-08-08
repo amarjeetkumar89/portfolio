@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sora: 'Sora', sans-serif;
+    --font-inter: 'Inter', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-inter);
+    background-color: #131315;
+    color: #e5e1e4;
+  }
+
+  h1, h2, h3, h4, .font-sora {
+    font-family: var(--font-sora);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Glassmorphism Cards */
+.glass-card {
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  border-left: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.glass-card-hover {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card-hover:hover {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(0, 210, 255, 0.3);
+  box-shadow: 0 10px 40px -10px rgba(0, 210, 255, 0.15);
+}
+
+/* Neon Glow Effects */
+.neon-glow-primary {
+  transition: all 0.3s ease;
+}
+
+.neon-glow-primary:hover {
+  box-shadow: 0 0 30px rgba(0, 210, 255, 0.45);
+}
+
+.neon-glow-secondary {
+  transition: all 0.3s ease;
+}
+
+.neon-glow-secondary:hover {
+  box-shadow: 0 0 30px rgba(237, 177, 255, 0.45);
+}
+
+/* Aurora Blurs */
+.aurora-blur {
+  position: fixed;
+  width: 600px;
+  height: 600px;
+  filter: blur(140px);
+  opacity: 0.16;
+  z-index: 0;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* Material symbols utility */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  display: inline-block;
+  line-height: 1;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #131315;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2a2c;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00d2ff;
+}
